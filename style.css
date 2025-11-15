@@ -1,0 +1,87 @@
+body
+{
+    background-color: 134074;
+}
+.container
+{
+    display: flex;
+    justify-content:space-around;
+}
+.home-title
+{
+    color: white;
+    font-weight: bold;  
+    font-size: 40px;
+    text-align: center;
+}
+.guest-title
+{
+    color: white;
+    font-weight: bold;  
+    font-size: 40px;
+    text-align: center;
+}
+.home-score-background
+{
+    background-color: 0a0908;
+    width: 150px;
+    height: 100px;
+    margin: 40px;
+    border-radius: 10px;
+}
+.guest-score-background
+{
+    background-color: 0a0908;
+    width: 150px;
+    height: 100px;
+    margin: 40px;
+    border-radius: 10px;
+    
+}
+#score-home-element
+{
+    font-family: "Bitcount Grid Single", system-ui;
+    color:brown;
+    font-weight: bold;  
+    text-align: center;
+    font-weight: 400; /* thickness is 400 default..bold is 700 */
+    font-size: 100px;  /* how large or small the text appears-controls size */
+    
+    font-style: normal;  /* controls slant, italics or not, style is normal,italic,oblique(slanted version of normal) */
+    margin: 0 auto;
+    
+  
+    
+    
+    
+    
+}
+#score-guest-element
+{
+    font-family: "Bitcount Grid Single", system-ui;
+    color:brown;
+    font-weight: bold;  
+    font-size: 100px;
+    text-align: center;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 auto;
+    
+   
+
+}
+.btn
+{
+    background-color: brown;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    border:2px solid black;
+    border-radius: 5px;
+    margin: 5px;
+    
+    
+}
+
+

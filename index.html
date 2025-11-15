@@ -1,0 +1,37 @@
+<html><!-- basketball scoreboard -->
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Happy+Monkey&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="Home-score">
+                <h3 class="home-title">HOME</h3>
+                <div class="home-score-background">
+                    <h3 id="score-home-element">0</h3>
+                </div>
+                <div class="btn-container">
+                    <button class="btn" id="free-throw-home-el" onclick="freethrowhome()">+1</button>
+                    <button class="btn" id="mid-range-home-el" onclick="midrangehome()">+2</button>
+                    <button class="btn" id="long-range-home-el" onclick="longrangehome()">+3</button>
+                </div>
+
+            </div>
+
+            <div class="Guest-score">
+                <h3 class="guest-title">GUEST</h3>
+                <div class="guest-score-background">
+                    <h3 id="score-guest-element">0</h3>
+                </div>
+                <div class="btn=container">
+                    <button class="btn" id="free-throw-guest" onclick="freethrowguest()">+1</button>
+                    <button class="btn" id="mid-range-guest-el" onclick="midrangeguest()">+2</button>
+                    <button class="btn" id="long-range-guest-el" onclick="longrangeguest()">+3</button>
+                </div>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
